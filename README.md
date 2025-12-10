@@ -20,10 +20,6 @@ To run LCalculator, you need Python installed on your machine.
 
 Python 3.x
 
-Tkinter library (Mostly comes bundled with Python - Can be installed with "pip install tk")
-
-calculator.dll (This is required for the backend functionality)
-
 ## Steps to run:
 
 Clone the repository.
